@@ -6,6 +6,8 @@ There is a lot of soldering going on here so I'd recommend you have some basic s
 
 I made a lot of adjustments to the original creator's button box. I adjusted button placement as well as combined a few of the objects to make it easier to 3D print. The shifter button slots were also adjusted to be much closer to allow faster shifting and better magnet contact. These paddles rely on magnets without springs so they must be light which is why the 3D printed paddles are ideal, but I did space them to 15mm holes so you could use Thrustmaster paddles if you wanted. But again those are SUPER heavy and hard to use with only 6-10 magnets.
 
+There are 3 variations of the shifter paddles. I liked the long variation personally. The flat version is VERY tight to a non-dished wheel so I'd recommend only using those for a dished wheel. They are all a quick print though so test them all out :)
+
 ## Arduino Micro pin-out
 I recommend unsoldering the 6-Pins from the ICSP to allow more room when putting the box together. The below is if you were looking at the button box from the front. Don't worry too much about copying my order for the below. You can always change assignments in the SimHub Arduino file. EXCEPT for the OLED ports, SCL and SDA are required to go into their specific pins on the Arduino Micro.
 
