@@ -48,6 +48,16 @@ I soldered the gray colored wire side starting on the V+ port of the female head
 
 I won't go into how to put the shifters together because this YouTube video by the original creator is perfect: https://www.youtube.com/watch?v=kEENwVqYf5s
 
+More Pictures:
+![Preview Back 1](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_back1.png)
+![Preview Back 2](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_back2.png)
+![Preview Back 3](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_back3.png)
+![Preview Build 1](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_build1.png)
+![Preview Build 2](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_build2.png)
+![Preview Build 3](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_build3.png)
+![Preview Front 2](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_front2.png)
+![Preview Front 3](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_front3.png)
+
 ## How To Configure SimHub
 After your button box is hot off of the 3D printer, soldered and put together, you'll need to configure it with SimHub. Connect the box to your computer with a Micro USB cable and let's get started. First, we need to program the box with custom protocols.
 
