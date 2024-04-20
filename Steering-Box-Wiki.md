@@ -93,4 +93,4 @@ isnull([DataCorePlugin.GameData.NewData.Gear], '-') + ',' + isnull([DataCorePlug
 If the screen has a small rainbow-ish colored line on the top/bottom/left/right, try to re-compile the Arduino SimHub code after changing the TFTScreen.h to a different screen type. You may have a different 0.96 Inch screen that has different offsets. Remember to uncheck the Arduino device in SimHub first or else you won't be able to re-upload the compiled Arduino code to it.
 
 ## SimHub LED Profile
-I highly recommend using Daniel Newman's LED profile. These are just amazing and he has put a lot of work into them. For this box, get the 3/10/3 RPMs Profile (https://www.danielnewmanracing.com/downloads.php) and follow his steps to install.
+I highly recommend using Daniel Newman's LED profile. These are just amazing and he has put a lot of work into them. For this box, I use the 3/10/3 RPMs Profile (https://www.danielnewmanracing.com/downloads.php) and follow his steps to install.
