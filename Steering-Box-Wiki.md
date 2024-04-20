@@ -33,7 +33,7 @@ I recommend unsoldering the 6-Pins from the ICSP to allow more room when putting
 * 21 - RGB LED Board Data
 * 22 - OLED DC
 * 23 - OLED CS
-* 5V - LED Board & Encoders
+* 5V - OLED, RGB LED Board & Encoders
 * RESET - OLED Reset
 * GND - Grounds for everything should tie into either GND port of Arduino Micro
 
