@@ -9,7 +9,7 @@ I made a lot of adjustments to the original creator's button box. I adjusted but
 There are 3 variations of the shifter paddles. I liked the long variation personally. The flat version is VERY tight to a non-dished wheel so I'd recommend only using those for a dished wheel. They are all a quick print though so test them all out :)
 
 ## Arduino Micro pin-out
-I recommend unsoldering the 6-Pins from the ICSP to allow more room when putting the box together. The below is if you were looking at the button box from the front. Don't worry too much about copying my order for the below. You can always change assignments in the SimHub Arduino file. EXCEPT for the OLED ports, SCL and SDA are required to go into their specific pins on the Arduino Micro.
+I recommend unsoldering the 6-Pins from the ICSP to allow more room when putting the box together. The below is if you were looking at the button box from the front. Don't worry too much about copying my order for the below. You can always change assignments in the SimHub Arduino file. EXCEPT for the OLED ports (DC, CS, SCL and SDA) which are required to go into their specific pins on the Arduino Micro. DC and CS can be adjusted in the TFTScreen.h if needed, but SCL and SDA cannot be moved.
 
 * 0 - None (can't use)
 * 1 - Funky Switch 1
