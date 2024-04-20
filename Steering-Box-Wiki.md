@@ -43,6 +43,9 @@ This is the end result of the printed face and mid plates with heat inserts (her
 ![Build 1](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_back4.png)
 ![Build 2](https://github.com/SodyFX/SteeringBox/blob/main/images/preview_build4a.png)
 
+**FOR THE USB MALE/FEMALE PLUG:**
+I soldered the gray colored wire side starting on the V+ port of the female header to the side of the male header where the model ends (so where the P is). Just follow the wires otherwise. DO NOT USE THE SG HOLE ON THE FEMALE SIDE. You don't need it.
+
 I won't go into how to put the shifters together because this YouTube video by the original creator is perfect: https://www.youtube.com/watch?v=kEENwVqYf5s
 
 ## How To Configure SimHub
