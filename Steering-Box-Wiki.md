@@ -66,7 +66,8 @@ After your button box is hot off of the 3D printer, soldered and put together, y
 * Open SimHub's Arduino IDE (`C:\Program Files (x86)\SimHub\_Addons\Arduino\ArduinoIDE\arduino-1.6.13\arduino.exe`)
 * Go to Tools, Board and select **Arduino/Genuino Micro**
 * Go to Tools, Port and select your Arduino Micro's COM port
-* Remove Comment (//) from `INCLUDE_WS2812B`, `INCLUDE_GAMEPAD`, `INCLUDE_GAMEPADAXIS`, `INCLUDE_ENCODERS` and `INCLUDE_BUTTONS`
+* Remove Comment (//) from `INCLUDE_WS2812B`, `INCLUDE_GAMEPAD`, `INCLUDE_GAMEPADAXIS`, `INCLUDE_ENCODERS` and `INCLUDE_BUTTONS` from DisplayClientV2 file.
+
 ![Comment Removal](https://github.com/SodyFX/SteeringBox/blob/main/images/DisplayClientV2_1.png)
 * If updating a customized SHCustomProtocol.h, make sure `#include TFTScreen.h` is included on top of the file and all other customizations from [SHCustomProtocol.h](https://github.com/SodyFX/SteeringBox/blob/main/SHCustomProtocol.h) are included as well. If you're just copying my SHCustomProtocol.h, skip this step
 * Click on the down arrow on the top right of Arduino IDE and scroll down to TFTScreen.h. Comment out the appropriate line on the top of this file depending on if your OLED screen had a green tab or blue tab on it and then go to File -> Save
