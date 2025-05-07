@@ -94,3 +94,19 @@ If the screen has a small rainbow-ish colored line on the top/bottom/left/right,
 
 ## SimHub LED Profile
 I highly recommend using Daniel Newman's LED profile. These are just amazing and he has put a lot of work into them. For this box, I use the 3/10/3 RPMs Profile (https://www.danielnewmanracing.com/downloads.php) and follow his steps to install.
+
+## Simagic Evo Wheelbase QuickConnect
+I added 3D files in order to convert the steering box from a USB plug to a Simagic QR plug with pogo pins to utilize the USB passthrough on the Evo wheelbases. You will need to print the STL and insert 2 4-pin pogo pin connects in each side. I also recommend using glue to hold them in place. Solder the other side. From left to right with the back of the wheel facing you: 
+
+USB Data+
+Empty
+Empty
+USB Data-
+Ground
+Empty
+5V/VCC
+Empty
+
+I connected the wires from the steering box to JST connectors so it was easier to plug into the 3D printed "PCB" plate.
+
+Pogo Pins: https://www.amazon.com/dp/B09NKGVSZ8
